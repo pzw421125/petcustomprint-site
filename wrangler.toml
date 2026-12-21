@@ -1,0 +1,8 @@
+name = "petcustomprint-site"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# 静态资源直接绑定（Workers Static Assets）
+[assets]
+directory = "./dist"
+binding = "ASSETS"

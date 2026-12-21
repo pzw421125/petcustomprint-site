@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://petcustomprint-site.pages.dev/sitemap.xml
